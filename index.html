@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Animated Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  </head>
+  <body>
+    <div class="main container-fluid px-lg-5 px-2">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light mb-4 sticky-top" style="z-index: 1030;">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#">Portfolio</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects">Projects</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div id="home" class="home d-flex flex-column flex-lg-row align-items-center justify-content-center pt-5 mt-5 mb-5 w-100" style="gap: 2rem;">
+            <div class="left d-flex flex-column justify-content-center align-items-start text-center text-lg-start p-0 w-100 w-lg-50 mb-4 mb-lg-0">
+                <div class="w-100">
+                    <h1 class="mb-3 w-100 fs-3">Hello, I'm <span class="name fs-1">Haram Nawaz</span></h1>
+                    <p class="h3 mb-3 w-100">I'm a web developer</p>
+                    <p class="lead mb-4 w-100">
+                        I specialize in building modern, responsive, and user-friendly websites and web applications. With a passion for clean code and creative design, I help businesses and individuals bring their ideas to life on the web.
+                    </p>
+                    <div class="d-flex flex-column flex-sm-row align-items-center align-items-sm-stretch gap-2 w-100">
+                        <a href="#projects" class="btn btn-primary btn-lg px-4 w-100" style="max-width: 300px;">View Projects</a>
+                        <a href="#contact" class="btn btn-outline-primary btn-lg px-4 w-100" style="max-width: 300px;">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+            <div class="right d-flex justify-content-center align-items-center p-0 w-100 w-lg-50">
+                <div class="wrap overflow-hidden w-100">
+                    <img src="./hero.jpg" alt="Haram Nawaz Portrait" class="img-fluid rounded w-100 shadow-lg">
+                </div>
+            </div>
+        </div>
+        <div id="projects" class="projects row align-items-center mb-5 w-100">
+            <div class="left projects col-12 col-md-6 mb-4 mb-md-0 w-100">
+                <h1 class="text-center fs-1">My Projects</h1>
+                <p class="text-center">Here are some of my projects</p>
+            <div class="ba-project d-flex flex-column flex-md-row w-100 gap-4 mt-4">
+                <div class="project-card d-flex flex-column align-items-center text-center p-3 overflow-hidden" >
+                    <a href="https://haram-portfolio-updated.netlify.app/" target="_blank"><img src="./Haram-Nawaz-Portfolio.png" alt="Project 1" class="img-fluid mb-3 rounded shadow"></a>
+                    <h3 class="mb-2"><a class="text-black text" href="https://haram-portfolio-updated.netlify.app/" target="_blank">Modern Portfolio</a></h3>
+                    <p>A modern portfolio site built with HTML, CSS, and JavaScript and GSAP for animations.</p>
+                </div>
+                <div class="project-card d-flex flex-column align-items-center text-center p-3 overflow-hidden">
+                    <a href="https://burgerhouserestaurent.netlify.app/" target="_blank"><img src="./Burger-House.png" alt="Project 2" class="img-fluid mb-3 rounded shadow"></a>
+                    <h3 class="mb-2"><a class="text-black text" href="https://burgerhouserestaurent.netlify.app/" target="_blank">Burger House</a></h3>
+                    <p>A responsive restaurant landing page built with HTML, CSS, and JavaScript and bootstrap for layout.</p>
+                </div>
+                <div class="project-card d-flex flex-column align-items-center text-center p-3 overflow-hidden" >
+                    <a href="https://treatyhealth.netlify.app/" target="_blank"><img src="./Treaty-Health.png" alt="Project 3" class="img-fluid mb-3 rounded shadow"></a>
+                    <h3 class="mb-2"><a class="text-black text" href="https://treatyhealth.netlify.app/" target="_blank">Treaty Health</a></h3>
+                    <p>A responsive hospital communication landing page built with HTML, CSS, and JavaScript.</p>
+                </div>
+            </div>
+            </div>
+        </div>
+        <div id="contact" class="contact row align-items-center mb-5 w-100">
+            <div class="left col-12 col-md-6 mb-4 mb-md-0 w-100">
+                <h1 class="text-center fs-1">Contact Us</h1>
+                <p class="text-center">We are here to help you</p>
+            <div class="contact-form-container w-100 d-flex justify-content-center">
+                <form class="w-100" style="max-width: 500px;">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Your Name</label>
+                        <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email address</label>
+                        <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" rows="4" placeholder="Type your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                </form>
+            </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

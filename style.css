@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none !important;
+}
+
+*::selection{
+    background-color: #007bff;
+    color: #fff;
+}
+
+@font-face {
+    font-family: "robuck";
+    src: url("./Robuck\ Regular.otf");
+}
+
+.name{
+    color: #007bff;
+    font-family: robuck;
+    letter-spacing: .1vw;
+    font-weight: 100;
+}
+
+.wrap img {
+    transition: all 0.3s ease-in-out !important;
+}
+
+.wrap img:hover {
+    transform: scale(1.1) !important;
+}
+
+/* 
+  The issue is that .left h1 is not positioned relative, so the ::before pseudo-element is absolutely positioned relative to the nearest positioned ancestor, which is likely the body or a container, causing the line to span the full width of the screen. 
+  To fix this, set .left h1 { position: relative; } and adjust the ::before to only span the h1.
+*/
+
+.left h1 {
+    position: relative;
+    z-index: 1;
+    padding-bottom: 10px;
+}
+
+.left h1::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0%;
+    height: 5px;
+    background-color: #007bff;
+    transition: width 0.3s;
+    z-index: -1;
+}
+
+.left h1:hover::before {
+    width: 100%;
+}
+
+.projects h1{
+    font-family: robuck;
+    letter-spacing: .1vw;
+    font-weight: 100;
+    color: #007bff;
+}
+
+.project-card img{
+    transition: all 0.2s ease-in-out !important;
+    cursor: pointer;
+}
+
+.project-card img:hover{
+    transform: scale(1.1) !important;
+}
+
+.contact h1{
+    font-family: robuck;
+    letter-spacing: .1vw;
+    font-weight: 100;
+    color: #007bff;
+}
